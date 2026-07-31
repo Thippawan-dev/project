@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Spectral:wght@400;500;600&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+    <title>CAMTWOYOU | กล้องมือสอง</title>
+</head>
+<body>
+    <!-- ============ NAVBAR ============ -->
+    <div class="wrap">
+        <header class="navbar">
+        <a href="index.html" class="logo">
+            <svg class="aperture" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="18" stroke="#3E2E22" stroke-width="1.5"/>
+            <g stroke="#A3432A" stroke-width="1.5">
+            <path d="M20 6 L24 16 L14 16 Z"/>
+            <path d="M34 20 L24 24 L24 14 Z"/>
+            <path d="M20 34 L16 24 L26 24 Z"/>
+            <path d="M6 20 L16 16 L16 26 Z"/>
+            </g>
+            <circle cx="20" cy="20" r="4" fill="#3E2E22"/>
+            </svg>
+            CAMTWOYOU
+        </a>
+        <ul class="nav-links">
+            <a href="index.html">หน้าแรก</a>
+            <a href="menu.html">เมนู</a>
+            <a href="contact.html">ติดต่อเรา</a>
+        </ul>
+        </header>
+    </div>
+
+    <main>
+    <section class="page-header">
+        <div class="container">
+        <p class="eyebrow">Get in touch</p>
+        <h1>ติดต่อเรา</h1>
+        <p>แวะมาเยี่ยมชมร้าน ลองจับกล้องจริง หรือทักมาสอบถามก่อนได้ทุกช่องทาง</p>
+        </div>
+    </section>
+
+    <section class="container section">
+        <div class="contact-info">
+        <div class="info-card">
+            <div class="icon">⌂</div>
+            <h3>ADDRESS</h3>
+            <p>234 ซอยแมรี่ 19 อีสตันบลู กรุงเทพฯ 12345</p>
+        </div>
+        <div class="info-card">
+            <div class="icon">☎</div>
+            <h3>เบอร์โทรศัพท์</h3>
+            <p>02-123-4567<br>089-999-9999</p>
+        </div>
+        <div class="info-card">
+            <div class="icon">✉</div>
+            <h3>อีเมล</h3>
+            <p>camtwoyou@gmail.com<br>camtwoyou2@gmail.com</p>
+        </div>
+        <div class="info-card">
+            <div class="icon">⏱</div>
+            <h3>Open-Close</h3>
+            <p>Tuesday–Sunday 10:00–20:00<br>Close Monday</p>
+        </div>
+        </div>
+
+        <div class="contact-wrap">
+        <form class="contact-form" onsubmit="return false;">
+            <div class="form-field">
+            <label for="fname">ชื่อ</label>
+            <input type="text" id="fname" name="fname" placeholder="ชื่อ-นามสกุล">
+            </div>
+            <div class="form-field">
+            <label for="femail">อีเมล</label>
+            <input type="email" id="femail" name="femail" placeholder="you@example.com">
+            </div>
+            <div class="form-field full">
+            <label for="fsubject">หัวข้อ</label>
+            <input type="text" id="fsubject" name="fsubject" placeholder="เรื่องที่ต้องการติดต่อ">
+            </div>
+            <div class="form-field full">
+            <label for="fmessage">ข้อความ</label>
+            <textarea id="fmessage" name="fmessage" rows="5" placeholder="พิมพ์ข้อความของคุณที่นี่..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary submit-btn">ส่งข้อความ</button>
+        </form>
+
+        <div>
+            <div class="map-card">
+            <iframe
+                src="https://www.google.com/maps?q=Charoen%20Krung%20Road%2C%20Bangkok&output=embed"
+                title="แผนที่ร้าน Camtwoyou Co."
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="hours-card">
+            <h3>Open</h3>
+            <div class="hours-row"><span>Monday</span><span>Close</span></div>
+            <div class="hours-row"><span>Tuesday – Friday</span><span>10:00 – 20:00</span></div>
+            <div class="hours-row"><span>Saturday – Sunday</span><span>9:30 – 19:30</span></div>
+            </div>
+        </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+    <div class="wrap">
+        <div class="footer-grid">
+        <div>
+            <h4>CAMTWOYOU</h4>
+            <p>234 ซอยแมรี่ 19 อีสตันบลู กรุงเทพฯ 12345</p>
+            <p>โทร. 02-123-4567</p>
+            <div class="socials">
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="Instagram">IG</a>
+            </div>
+        </div>
+        <div>
+            <h4>Link</h4>
+            <ul class="footer-links">
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="menu.html">เมนู</a></li>
+            <li><a href="contact.html">ติดต่อเรา</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Open</h4>
+            <p>Tuesday – Sunday</p>
+            <p>10:00 – 20:00 PM</p>
+            <p>Close Monday</p>
+        </div>
+        </div>
+        <p class="copyright">© 2026 CAMTWOYOU — สงวนลิขสิทธิ์ทั้งหมด</p>
+    </div>
+    </footer>
+</body>
+</html>
